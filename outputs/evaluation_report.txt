@@ -1,0 +1,2 @@
+R2 Score : 0.6563038722993619
+Mean Absolute Error : 23.24221895917595
